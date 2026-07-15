@@ -1,0 +1,17 @@
+services:
+  englishos:
+    build: .
+    ports:
+      - "3333:3333"
+    environment:
+      NODE_ENV: production
+      PORT: 3333
+      DATABASE_PATH: /data/englishos.db
+      SESSION_DAYS: 30
+      SEED_DEMO_USER: "true"
+    volumes:
+      - englishos_data:/data
+    restart: unless-stopped
+
+volumes:
+  englishos_data:

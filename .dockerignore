@@ -1,0 +1,11 @@
+node_modules
+dist
+dist-server
+coverage
+server/data/*.db
+server/data/*.db-*
+.git
+.github
+.env
+*.log
+qa-screenshots

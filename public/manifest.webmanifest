@@ -1,0 +1,17 @@
+{
+  "name": "EnglishOS · Live in English",
+  "short_name": "EnglishOS",
+  "description": "A complete English immersion system from A1 to C2.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#0f172a",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
